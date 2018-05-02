@@ -1,7 +1,7 @@
 # Welcome to the graphics-engine wiki! #
 
 ## General ##
-This All documentation is included within the source files.  However, LWJGL 3.1.6 as well as JOML 1.9.9 is required to edit this API correctly.  
+All the documentation is included within the source files.  However, LWJGL 3.1.6 as well as JOML 1.9.9 is required to edit this API correctly.  
 ### LWJGL 3 ###
 LWJGL (Lightweight Java Game Library) 3 can be downloaded at their website here: [LWJGL](https://www.lwjgl.org/download)
 ### JOML ###
